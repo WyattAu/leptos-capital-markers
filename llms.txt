@@ -1,10 +1,10 @@
 # leptos-capital-markers
 
-> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+> Capital city markers for leptos-leaflet: renders weather-aware markers on a Leaflet map. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
 
 ## Crates
 
-- [leptos-capital-markers](https://docs.rs/leptos-capital-markers): v?, 
+- [leptos-capital-markers](https://docs.rs/leptos-capital-markers): v0.1.1, Capital city markers for leptos-leaflet: renders weather-aware markers on a Leaflet map
 
 ## Docs
 
